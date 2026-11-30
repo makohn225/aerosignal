@@ -17,6 +17,8 @@
     const cards = k.includes("mountain") ? ["dpFly", "daFly", "tdFly", "ltFly"] : k.includes("helo") ? ["dpFly", "ltFly", "daFly", "recFly"] : ["dpFly", "tdFly", "ltFly", "recFly"];
     const tiles = ["Groundspeed", "GPS altitude", "Next", "Destination", "Fuel now (estimate)", "Terrain ahead", "Nearest airports"];
     if (k.includes("ifr")) tiles.splice(2, 0, "Track");
+    // p354 (Nov 30): pilots who fly IFR most get the Alternate card in place of the descent cue
+    if (k.includes("ifr") && !k.includes("mountain") && !k.includes("helo")) { const i = cards.indexOf("tdFly"); if (i >= 0) cards[i] = "alFly"; }
     return { cards, tiles };
   }
   function layout() { let l = null; try { l = S.flyLayout; } catch (e) {} const d = defaults(); return { cards: (l && l.cards) || d.cards, tiles: (l && l.tiles) || d.tiles, own: !!l }; }

@@ -64,3 +64,6 @@ fixed November 2, 2026). Anchor to the last panel in that chain instead, current
 p353 (IFR alternate, #iaPanel, November 23, 2026) sits after #acPanel when it is present, otherwise after #ltPanel. It never
 anchors to #ltPanel while #acPanel exists, so it does not fight p260. A new panel at the end of the chain goes after #iaPanel
 (shown only on civil IFR flights), falling back to #acPanel and then #ltPanel.
+
+The competitive upgrade task used p354 on November 30, 2026 (Alternate card #alFly on the Fly screen; it registers in
+p264 CARDS and made a small noted edit to p264 defaults so IFR pilots get it in place of the descent cue).

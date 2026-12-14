@@ -69,3 +69,5 @@ The competitive upgrade task used p354 on November 30, 2026 (Alternate card #alF
 p264 CARDS and made a small noted edit to p264 defaults so IFR pilots get it in place of the descent cue).
 The competitive upgrade task used p355 on December 7, 2026 (Lost comms plan #lostPanel; it anchors after #iaPanel, falling back to #acPanel
 and #ltPanel. A new panel at the end of the chain goes after #lostPanel, shown only on civil IFR flights, then #iaPanel, #acPanel, #ltPanel).
+The competitive upgrade task used p356 on December 14, 2026 (Days ahead outlook #daoPanel; it anchors after #lostPanel, falling back to #iaPanel,
+#acPanel and #ltPanel. A new panel at the end of the chain goes after #daoPanel, which shows on every brief with a route except mission briefs).
